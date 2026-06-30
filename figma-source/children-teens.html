@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Therapy for Children &amp; Teens | Johnson Counseling Services</title>
+  <meta name="description" content="Support for children, adolescents, and teens (ages 4–18) working through emotional struggles, self-esteem, behavioral issues, and change in Bloomington, MN." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&family=Lora:wght@600&display=swap" rel="stylesheet" />
+  <style>
+    html, body { width: 1280px; min-width: 1280px; max-width: 1280px; }
+
+    :root {
+      --color-text: #2E2E2E;
+      --color-page-bg: #F7F6F1;
+      --color-card: #FFFFFF;
+      --color-section-tint: #E4E8D8;
+      --color-brand: #4A5D3A;
+      --color-sage: #8A9A5B;
+      --color-cta: #8C5A42;
+      --color-cta-hover: #764C37;
+      --color-off-white: #F7F6F1;
+      --color-border: #E0E0DA;
+      --color-shadow: rgba(0, 0, 0, .06);
+      --font-heading: "Fraunces", "Lora", serif;
+      --font-body: "Inter", sans-serif;
+      --container-max: 1200px;
+      --side-padding: 16px;
+      --section-padding: 40px;
+      --card-radius: 12px;
+      --placeholder-radius: 8px;
+      --card-padding: 24px;
+      --button-radius: 8px;
+      --header-height: 60px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--color-page-bg);
+      color: var(--color-text);
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.6;
+      text-rendering: optimizeLegibility;
+    }
+
+    img,
+    svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: var(--color-brand);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+
+    a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--color-sage);
+      outline-offset: 3px;
+    }
+
+    h1,
+    h3,
+    p,
+    ul {
+      margin-top: 0;
+    }
+
+    h1,
+    h2,
+    h3 {
+      color: var(--color-brand);
+      font-family: var(--font-heading);
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 32px;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      font-size: 20px;
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin-bottom: 18px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul.body-list {
+      margin: 0 0 24px;
+      padding-left: 22px;
+    }
+
+    ul.body-list li {
+      margin-bottom: 12px;
+      padding-left: 4px;
+    }
+
+    ul.body-list li::marker {
+      color: var(--color-sage);
+      font-weight: 700;
+    }
+
+    ul.body-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .lead {
+      color: var(--color-brand);
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    .callout {
+      margin: 28px 0;
+      padding: 20px;
+      background: var(--color-section-tint);
+      border-radius: var(--card-radius);
+    }
+
+    .callout p {
+      margin-bottom: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -120px;
+      z-index: 1000;
+      padding: 10px 14px;
+      background: var(--color-card);
+      color: var(--color-brand);
+      border: 1px solid var(--color-border);
+      border-radius: var(--button-radius);
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 var(--side-padding);
+    }
+
+    .text-column {
+      max-width: 720px;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      min-height: var(--header-height);
+      background: var(--color-card);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 14px;
+      min-height: var(--header-height);
+    }
+
+    .brand-link {
+      order: 1;
+      display: inline-flex;
+      flex-direction: column;
+      gap: 0;
+      color: var(--color-brand);
+      text-decoration: none;
+    }
+
+    .brand-name {
+      font-family: var(--font-heading);
+      font-size: 18px;
+      line-height: 1.15;
+      font-weight: 600;
+      color: var(--color-brand);
+    }
+
+    .brand-tagline {
+      display: none;
+      color: var(--color-text);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .header-actions {
+      order: 3;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .phone-link {
+      color: var(--color-brand);
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .mobile-menu-toggle {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    .hamburger {
+      order: 4;
+      display: inline-flex;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--color-border);
+      border-radius: var(--button-radius);
+      background: var(--color-card);
+      color: var(--color-brand);
+      cursor: pointer;
+    }
+
+    .hamburger-lines,
+    .hamburger-lines::before,
+    .hamburger-lines::after {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: var(--color-brand);
+      content: "";
+    }
+
+    .hamburger-lines {
+      position: relative;
+    }
+
+    .hamburger-lines::before,
+    .hamburger-lines::after {
+      position: absolute;
+      left: 0;
+    }
+
+    .hamburger-lines::before {
+      top: -6px;
+    }
+
+    .hamburger-lines::after {
+      top: 6px;
+    }
+
+    .site-nav {
+      order: 5;
+      flex-basis: 100%;
+      width: 100%;
+      display: none;
+      padding: 0 0 16px;
+    }
+
+    .mobile-menu-toggle:checked ~ .site-nav {
+      display: block;
+    }
+
+    .nav-list,
+    .dropdown-list,
+    .footer-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .nav-link,
+    .dropdown-list a {
+      display: block;
+      padding: 10px 0;
+      color: var(--color-text);
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .nav-link:hover,
+    .dropdown-list a:hover {
+      color: var(--color-brand);
+      text-decoration: underline;
+      text-underline-offset: 5px;
+    }
+
+    .nav-item--dropdown {
+      position: relative;
+    }
+
+    .dropdown-list {
+      display: grid;
+      gap: 0;
+      padding: 0 0 6px 16px;
+      border-left: 2px solid var(--color-section-tint);
+    }
+
+    .dropdown-list a {
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 14px 28px;
+      border-radius: var(--button-radius);
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.2;
+      text-align: center;
+      text-decoration: none;
+      transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+    }
+
+    .button--primary {
+      border: 2px solid var(--color-cta);
+      background: var(--color-cta);
+      color: var(--color-card);
+    }
+
+    .button--primary:hover {
+      border-color: var(--color-cta-hover);
+      background: var(--color-cta-hover);
+      color: var(--color-card);
+      text-decoration: none;
+    }
+
+    .button--header {
+      display: none;
+      min-height: 40px;
+      padding: 9px 16px;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    .button--small {
+      min-height: 42px;
+      padding: 10px 16px;
+      font-size: 14px;
+    }
+
+    .nav-cta {
+      margin-bottom: 8px;
+    }
+
+    .nav-cta .button {
+      width: 100%;
+    }
+
+    .section {
+      padding: var(--section-padding) 0;
+    }
+
+    .section--white {
+      background: var(--color-card);
+    }
+
+    .photo-placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--color-section-tint);
+      border: 1px solid var(--color-sage);
+      border-radius: var(--placeholder-radius);
+      color: var(--color-brand);
+      font-size: 15px;
+      font-style: italic;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .photo-placeholder--banner {
+      width: 100%;
+      aspect-ratio: 1600 / 600;
+      margin-bottom: 32px;
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      grid-template-areas: "sidebar" "main";
+      gap: 32px;
+      align-items: start;
+    }
+
+    .content-main {
+      grid-area: main;
+    }
+
+    .content-sidebar {
+      grid-area: sidebar;
+    }
+
+    .sidebar-card {
+      padding: 28px 24px;
+      background: var(--color-brand);
+      border-radius: var(--card-radius);
+      box-shadow: 0 2px 8px var(--color-shadow);
+    }
+
+    .sidebar-card p {
+      margin-bottom: 16px;
+      color: var(--color-off-white);
+    }
+
+    .sidebar-phone {
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .sidebar-phone a {
+      color: var(--color-off-white);
+      text-decoration: none;
+    }
+
+    .sidebar-card .button {
+      width: 100%;
+    }
+
+    .site-footer {
+      background: var(--color-brand);
+      color: var(--color-off-white);
+    }
+
+    .footer-inner {
+      display: grid;
+      gap: 32px;
+      padding: 48px var(--side-padding) 28px;
+    }
+
+    .footer-columns {
+      display: grid;
+      gap: 28px;
+    }
+
+    .footer-column h2 {
+      margin-bottom: 14px;
+      color: var(--color-off-white);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+
+    .footer-list {
+      display: grid;
+      gap: 8px;
+    }
+
+    .footer-list a,
+    .footer-column a {
+      color: var(--color-off-white);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+
+    .footer-column p {
+      margin: 0 0 10px;
+      color: var(--color-off-white);
+      font-size: 15px;
+    }
+
+    .footer-map-placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 150px;
+      margin-top: 14px;
+      background: var(--color-section-tint);
+      border: 1px solid var(--color-sage);
+      border-radius: var(--placeholder-radius);
+      color: var(--color-brand);
+      font-size: 15px;
+      font-style: italic;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .footer-bottom {
+      display: grid;
+      gap: 12px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(247, 246, 241, .28);
+    }
+
+    .footer-bottom p,
+    .footer-bottom a {
+      margin: 0;
+      color: var(--color-off-white);
+      font-size: 15px;
+    }
+
+    @media (min-width: 480px) {
+      .button--header {
+        display: inline-flex;
+      }
+
+      .nav-cta {
+        display: none;
+      }
+    }
+
+    @media (min-width: 768px) {
+      :root {
+        --side-padding: 24px;
+        --section-padding: 56px;
+      }
+
+      .brand-tagline {
+        display: block;
+      }
+
+      .brand-name {
+        font-size: 20px;
+      }
+
+      .footer-columns {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (min-width: 1001px) {
+      :root {
+        --section-padding: 80px;
+        --header-height: 72px;
+      }
+
+      body {
+        font-size: 18px;
+      }
+
+      h1 {
+        font-size: 48px;
+        line-height: 1.1;
+      }
+
+      h3 {
+        font-size: 24px;
+        line-height: 1.3;
+      }
+
+      .content-grid {
+        grid-template-columns: minmax(0, 720px) minmax(240px, 300px);
+        grid-template-areas: "main sidebar";
+        justify-content: center;
+        gap: 56px;
+      }
+
+      .content-sidebar {
+        position: sticky;
+        top: calc(var(--header-height) + 24px);
+      }
+
+      .header-inner {
+        flex-wrap: nowrap;
+        gap: 24px;
+      }
+
+      .hamburger {
+        display: none;
+      }
+
+      .site-nav {
+        order: 2;
+        flex: 1 1 auto;
+        flex-basis: auto;
+        width: auto;
+        display: block;
+        padding: 0;
+      }
+
+      .nav-list {
+        flex-direction: row;
+        align-items: center;
+        gap: 18px;
+      }
+
+      .nav-link {
+        padding: 22px 0;
+        font-size: 15px;
+      }
+
+      .dropdown-list {
+        position: absolute;
+        top: 100%;
+        left: -18px;
+        display: none;
+        min-width: 280px;
+        padding: 12px;
+        background: var(--color-card);
+        border: 1px solid var(--color-border);
+        border-radius: var(--card-radius);
+        box-shadow: 0 2px 8px var(--color-shadow);
+      }
+
+      .dropdown-list a {
+        padding: 8px 10px;
+        border-radius: 6px;
+      }
+
+      .dropdown-list a:hover {
+        background: var(--color-section-tint);
+        text-decoration: none;
+      }
+
+      .nav-item--dropdown:hover .dropdown-list,
+      .nav-item--dropdown:focus-within .dropdown-list {
+        display: grid;
+      }
+
+      .header-actions {
+        flex: 0 0 auto;
+      }
+
+      .button--header {
+        min-height: 44px;
+        padding: 11px 22px;
+        font-size: 15px;
+      }
+
+      .footer-inner {
+        padding-top: 64px;
+      }
+
+      .footer-bottom {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .phone-link {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" aria-label="Site header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/" aria-label="Johnson Counseling Services home">
+        <span class="brand-name">Johnson Counseling Services</span>
+        <span class="brand-tagline">Therapy for children, individuals and families.</span>
+      </a>
+
+      <input class="mobile-menu-toggle" type="checkbox" id="mobile-menu-toggle" aria-label="Toggle navigation menu" />
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li class="nav-cta"><a class="button button--primary button--small" href="/contact">Request an Appointment</a></li>
+          <li><a class="nav-link" href="/">Home</a></li>
+          <li><a class="nav-link" href="/about">About</a></li>
+          <li class="nav-item--dropdown">
+            <a class="nav-link" href="/services">Services</a>
+            <ul class="dropdown-list" aria-label="Services submenu">
+              <li><a href="/services/children-teens" aria-current="page">Children &amp; Teens</a></li>
+              <li><a href="/services/play-therapy">Play Therapy</a></li>
+              <li><a href="/services/help-for-frustrated-parents">Help for Frustrated Parents</a></li>
+              <li><a href="/services/families">Families &amp; Parents</a></li>
+              <li><a href="/services/individual-therapy">Individual Therapy</a></li>
+              <li><a href="/services/adoption">Adoption &amp; Adoptees</a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="/rates">Rates &amp; Insurance</a></li>
+          <li><a class="nav-link" href="/faq">FAQ</a></li>
+          <li><a class="nav-link" href="/contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions" aria-label="Header actions">
+        <a class="phone-link" href="tel:6122057989">612-205-7989</a>
+        <a class="button button--primary button--header" href="/contact">Request an Appointment</a>
+      </div>
+
+      <label class="hamburger" for="mobile-menu-toggle" aria-hidden="true">
+        <span class="hamburger-lines"></span>
+      </label>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section section--white" aria-label="Therapy for Children and Teens">
+      <div class="container">
+        <h1>Therapy for Children &amp; Teens</h1>
+
+        <div class="photo-placeholder photo-placeholder--banner" role="img" aria-label="Banner photo placeholder">Photo to come</div>
+
+        <div class="content-grid">
+          <aside class="content-sidebar">
+            <div class="sidebar-card">
+              <p class="sidebar-phone"><a href="tel:6122057989">612-205-7989</a></p>
+              <a class="button button--primary" href="/contact">Contact me to see how I can help your child</a>
+            </div>
+          </aside>
+
+          <div class="content-main text-column">
+            <p class="lead">I help children, adolescents, and teens (ages 4–18) work through a wide range of challenges:</p>
+
+            <ul class="body-list">
+              <li>Emotional struggles — sadness, anger, and rage; learning to self-regulate</li>
+              <li>Self-esteem — extreme shyness, difficulty making friends or connecting with peers</li>
+              <li>Behavioral issues — ADHD, pushing boundaries, disrespectful or oppositional behavior</li>
+              <li>Adapting to change — divorce, loss, blended families, a new school, and more</li>
+              <li>Adoptee-related issues</li>
+            </ul>
+
+            <div class="callout">
+              <p>I often work with <a href="/services/help-for-frustrated-parents">frustrated parents</a> and <a href="/services/adoption">adoptive families</a> — it's frequently most helpful for the child and the parents to work together for the best results.</p>
+            </div>
+
+            <p>In a comfortable, supportive setting, I offer a highly personalized approach tailored to each child's needs. I enjoy teaching children and teens skills to help them:</p>
+
+            <ul class="body-list">
+              <li>Build self-esteem</li>
+              <li>Communicate with others</li>
+              <li>Solve problems</li>
+              <li>Form healthy relationships</li>
+              <li>Manage anger</li>
+              <li>Calm down and cope with challenges</li>
+              <li>Express their feelings</li>
+            </ul>
+
+            <p>For younger children, I often use <a href="/services/play-therapy">play therapy</a>, a natural and effective way for kids to express what they can't yet put into words.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container footer-inner">
+      <div class="footer-columns">
+        <section class="footer-column" aria-labelledby="footer-explore-heading">
+          <h2 id="footer-explore-heading">Explore</h2>
+          <ul class="footer-list">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/services">Services</a></li>
+            <li><a href="/rates">Rates &amp; Insurance</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-column" aria-labelledby="footer-resources-heading">
+          <h2 id="footer-resources-heading">Client Resources</h2>
+          <ul class="footer-list">
+            <li><a href="/forms">New Client Forms</a></li>
+            <li><a href="/make-a-payment">Make a Payment</a></li>
+            <li><a href="/resources">Helpful Links &amp; Resources</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-column" aria-labelledby="footer-contact-heading">
+          <h2 id="footer-contact-heading">Get in touch</h2>
+          <p>Johnson Counseling Services · Suzanne Johnson, MA, LMFT</p>
+          <p>8100 Penn Avenue South, Suite 151, Bloomington, MN 55431</p>
+          <p><a href="tel:6122057989">612-205-7989</a></p>
+          <p><a href="mailto:suzanne@edinatherapy.com">suzanne@edinatherapy.com</a></p>
+          <div class="footer-map-placeholder" role="img" aria-label="Embedded map placeholder for Johnson Counseling Services office location">Embedded map to come</div>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <p><a href="/privacy">Privacy &amp; Confidentiality Policy</a></p>
+        <p>In a crisis? Call or text 988 (Suicide &amp; Crisis Lifeline), 24/7, or 911.</p>
+        <p>Serving Bloomington, Edina, Eden Prairie, Richfield, Minneapolis, St. Louis Park, and the Twin Cities.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

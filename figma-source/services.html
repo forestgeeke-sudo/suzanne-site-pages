@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How I Can Help | Johnson Counseling Services</title>
+  <meta name="description" content="Therapy services for children, teens, adults, families, and adoptive families and adoptees in Bloomington and the Twin Cities." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&family=Lora:wght@600&display=swap" rel="stylesheet" />
+  <style>
+    html, body { width: 1280px; min-width: 1280px; max-width: 1280px; }
+
+    :root {
+      --color-text: #2E2E2E;
+      --color-page-bg: #F7F6F1;
+      --color-card: #FFFFFF;
+      --color-section-tint: #E4E8D8;
+      --color-brand: #4A5D3A;
+      --color-sage: #8A9A5B;
+      --color-cta: #8C5A42;
+      --color-cta-hover: #764C37;
+      --color-off-white: #F7F6F1;
+      --color-border: #E0E0DA;
+      --color-shadow: rgba(0, 0, 0, .06);
+      --font-heading: "Fraunces", "Lora", serif;
+      --font-body: "Inter", sans-serif;
+      --container-max: 1200px;
+      --side-padding: 16px;
+      --section-padding: 40px;
+      --card-radius: 12px;
+      --placeholder-radius: 8px;
+      --card-padding: 24px;
+      --button-radius: 8px;
+      --header-height: 60px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--color-page-bg);
+      color: var(--color-text);
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.6;
+      text-rendering: optimizeLegibility;
+    }
+
+    img,
+    svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: var(--color-brand);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+
+    a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--color-sage);
+      outline-offset: 3px;
+    }
+
+    h1,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1,
+    h2,
+    h3 {
+      color: var(--color-brand);
+      font-family: var(--font-heading);
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 32px;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      font-size: 20px;
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin-bottom: 18px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -120px;
+      z-index: 1000;
+      padding: 10px 14px;
+      background: var(--color-card);
+      color: var(--color-brand);
+      border: 1px solid var(--color-border);
+      border-radius: var(--button-radius);
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 var(--side-padding);
+    }
+
+    .text-column {
+      max-width: 720px;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      min-height: var(--header-height);
+      background: var(--color-card);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 14px;
+      min-height: var(--header-height);
+    }
+
+    .brand-link {
+      order: 1;
+      display: inline-flex;
+      flex-direction: column;
+      gap: 0;
+      color: var(--color-brand);
+      text-decoration: none;
+    }
+
+    .brand-name {
+      font-family: var(--font-heading);
+      font-size: 18px;
+      line-height: 1.15;
+      font-weight: 600;
+      color: var(--color-brand);
+    }
+
+    .brand-tagline {
+      display: none;
+      color: var(--color-text);
+      font-size: 13px;
+      line-height: 1.35;
+    }
+
+    .header-actions {
+      order: 3;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .phone-link {
+      color: var(--color-brand);
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .mobile-menu-toggle {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    .hamburger {
+      order: 4;
+      display: inline-flex;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--color-border);
+      border-radius: var(--button-radius);
+      background: var(--color-card);
+      color: var(--color-brand);
+      cursor: pointer;
+    }
+
+    .hamburger-lines,
+    .hamburger-lines::before,
+    .hamburger-lines::after {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: var(--color-brand);
+      content: "";
+    }
+
+    .hamburger-lines {
+      position: relative;
+    }
+
+    .hamburger-lines::before,
+    .hamburger-lines::after {
+      position: absolute;
+      left: 0;
+    }
+
+    .hamburger-lines::before {
+      top: -6px;
+    }
+
+    .hamburger-lines::after {
+      top: 6px;
+    }
+
+    .site-nav {
+      order: 5;
+      flex-basis: 100%;
+      width: 100%;
+      display: none;
+      padding: 0 0 16px;
+    }
+
+    .mobile-menu-toggle:checked ~ .site-nav {
+      display: block;
+    }
+
+    .nav-list,
+    .dropdown-list,
+    .footer-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .nav-link,
+    .dropdown-list a {
+      display: block;
+      padding: 10px 0;
+      color: var(--color-text);
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .nav-link:hover,
+    .dropdown-list a:hover {
+      color: var(--color-brand);
+      text-decoration: underline;
+      text-underline-offset: 5px;
+    }
+
+    .nav-item--dropdown {
+      position: relative;
+    }
+
+    .dropdown-list {
+      display: grid;
+      gap: 0;
+      padding: 0 0 6px 16px;
+      border-left: 2px solid var(--color-section-tint);
+    }
+
+    .dropdown-list a {
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 14px 28px;
+      border-radius: var(--button-radius);
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.2;
+      text-align: center;
+      text-decoration: none;
+      transition: background-color .18s ease, border-color .18s ease, color .18s ease;
+    }
+
+    .button--primary {
+      border: 2px solid var(--color-cta);
+      background: var(--color-cta);
+      color: var(--color-card);
+    }
+
+    .button--primary:hover {
+      border-color: var(--color-cta-hover);
+      background: var(--color-cta-hover);
+      color: var(--color-card);
+      text-decoration: none;
+    }
+
+    .button--header {
+      display: none;
+      min-height: 40px;
+      padding: 9px 16px;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    .button--small {
+      min-height: 42px;
+      padding: 10px 16px;
+      font-size: 14px;
+    }
+
+    .nav-cta {
+      margin-bottom: 8px;
+    }
+
+    .nav-cta .button {
+      width: 100%;
+    }
+
+    .section {
+      padding: var(--section-padding) 0;
+    }
+
+    .section--white {
+      background: var(--color-card);
+    }
+
+    .photo-placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--color-section-tint);
+      border: 1px solid var(--color-sage);
+      border-radius: var(--placeholder-radius);
+      color: var(--color-brand);
+      font-size: 15px;
+      font-style: italic;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .card .photo-placeholder {
+      height: 200px;
+      width: 100%;
+    }
+
+    .intro {
+      margin-bottom: 32px;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      display: flex;
+      height: 100%;
+      flex-direction: column;
+      gap: 16px;
+      padding: var(--card-padding);
+      background: var(--color-card);
+      border-radius: var(--card-radius);
+      box-shadow: 0 2px 8px var(--color-shadow);
+    }
+
+    .card p {
+      margin-bottom: 0;
+    }
+
+    .card-link,
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      margin-top: auto;
+      color: var(--color-brand);
+      font-weight: 700;
+    }
+
+    .accordion {
+      margin-top: 32px;
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .accordion-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 56px;
+      padding: 14px 0;
+      color: var(--color-brand);
+      font-family: var(--font-heading);
+      font-size: 18px;
+      font-weight: 700;
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .accordion-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .accordion-item summary::after {
+      flex-shrink: 0;
+      content: "+";
+      font-size: 22px;
+      font-weight: 400;
+      line-height: 1;
+    }
+
+    .accordion-item[open] summary::after {
+      content: "\2212";
+    }
+
+    .accordion-body {
+      padding: 0 0 20px;
+    }
+
+    .accordion-body p {
+      margin-bottom: 0;
+    }
+
+    .closing-cta {
+      margin-top: 40px;
+    }
+
+    .site-footer {
+      background: var(--color-brand);
+      color: var(--color-off-white);
+    }
+
+    .footer-inner {
+      display: grid;
+      gap: 32px;
+      padding: 48px var(--side-padding) 28px;
+    }
+
+    .footer-columns {
+      display: grid;
+      gap: 28px;
+    }
+
+    .footer-column h2 {
+      margin-bottom: 14px;
+      color: var(--color-off-white);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+
+    .footer-list {
+      display: grid;
+      gap: 8px;
+    }
+
+    .footer-list a,
+    .footer-column a {
+      color: var(--color-off-white);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+
+    .footer-column p {
+      margin: 0 0 10px;
+      color: var(--color-off-white);
+      font-size: 15px;
+    }
+
+    .footer-map-placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 150px;
+      margin-top: 14px;
+      background: var(--color-section-tint);
+      border: 1px solid var(--color-sage);
+      border-radius: var(--placeholder-radius);
+      color: var(--color-brand);
+      font-size: 15px;
+      font-style: italic;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .footer-bottom {
+      display: grid;
+      gap: 12px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(247, 246, 241, .28);
+    }
+
+    .footer-bottom p,
+    .footer-bottom a {
+      margin: 0;
+      color: var(--color-off-white);
+      font-size: 15px;
+    }
+
+    @media (min-width: 480px) {
+      .button--header {
+        display: inline-flex;
+      }
+
+      .nav-cta {
+        display: none;
+      }
+    }
+
+    @media (min-width: 768px) {
+      :root {
+        --side-padding: 24px;
+        --section-padding: 56px;
+      }
+
+      .brand-tagline {
+        display: block;
+      }
+
+      .brand-name {
+        font-size: 20px;
+      }
+
+      .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-columns {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (min-width: 1001px) {
+      :root {
+        --section-padding: 80px;
+        --header-height: 72px;
+      }
+
+      body {
+        font-size: 18px;
+      }
+
+      h1 {
+        font-size: 48px;
+        line-height: 1.1;
+      }
+
+      h3 {
+        font-size: 24px;
+        line-height: 1.3;
+      }
+
+      .header-inner {
+        flex-wrap: nowrap;
+        gap: 24px;
+      }
+
+      .hamburger {
+        display: none;
+      }
+
+      .site-nav {
+        order: 2;
+        flex: 1 1 auto;
+        flex-basis: auto;
+        width: auto;
+        display: block;
+        padding: 0;
+      }
+
+      .nav-list {
+        flex-direction: row;
+        align-items: center;
+        gap: 18px;
+      }
+
+      .nav-link {
+        padding: 22px 0;
+        font-size: 15px;
+      }
+
+      .dropdown-list {
+        position: absolute;
+        top: 100%;
+        left: -18px;
+        display: none;
+        min-width: 280px;
+        padding: 12px;
+        background: var(--color-card);
+        border: 1px solid var(--color-border);
+        border-radius: var(--card-radius);
+        box-shadow: 0 2px 8px var(--color-shadow);
+      }
+
+      .dropdown-list a {
+        padding: 8px 10px;
+        border-radius: 6px;
+      }
+
+      .dropdown-list a:hover {
+        background: var(--color-section-tint);
+        text-decoration: none;
+      }
+
+      .nav-item--dropdown:hover .dropdown-list,
+      .nav-item--dropdown:focus-within .dropdown-list {
+        display: grid;
+      }
+
+      .header-actions {
+        flex: 0 0 auto;
+      }
+
+      .button--header {
+        min-height: 44px;
+        padding: 11px 22px;
+        font-size: 15px;
+      }
+
+      .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .footer-inner {
+        padding-top: 64px;
+      }
+
+      .footer-bottom {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .phone-link {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" aria-label="Site header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/" aria-label="Johnson Counseling Services home">
+        <span class="brand-name">Johnson Counseling Services</span>
+        <span class="brand-tagline">Therapy for children, individuals and families.</span>
+      </a>
+
+      <input class="mobile-menu-toggle" type="checkbox" id="mobile-menu-toggle" aria-label="Toggle navigation menu" />
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li class="nav-cta"><a class="button button--primary button--small" href="/contact">Request an Appointment</a></li>
+          <li><a class="nav-link" href="/">Home</a></li>
+          <li><a class="nav-link" href="/about">About</a></li>
+          <li class="nav-item--dropdown">
+            <a class="nav-link" href="/services" aria-current="page">Services</a>
+            <ul class="dropdown-list" aria-label="Services submenu">
+              <li><a href="/services/children-teens">Children &amp; Teens</a></li>
+              <li><a href="/services/play-therapy">Play Therapy</a></li>
+              <li><a href="/services/help-for-frustrated-parents">Help for Frustrated Parents</a></li>
+              <li><a href="/services/families">Families &amp; Parents</a></li>
+              <li><a href="/services/individual-therapy">Individual Therapy</a></li>
+              <li><a href="/services/adoption">Adoption &amp; Adoptees</a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="/rates">Rates &amp; Insurance</a></li>
+          <li><a class="nav-link" href="/faq">FAQ</a></li>
+          <li><a class="nav-link" href="/contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions" aria-label="Header actions">
+        <a class="phone-link" href="tel:6122057989">612-205-7989</a>
+        <a class="button button--primary button--header" href="/contact">Request an Appointment</a>
+      </div>
+
+      <label class="hamburger" for="mobile-menu-toggle" aria-hidden="true">
+        <span class="hamburger-lines"></span>
+      </label>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section section--white" aria-label="How I can help">
+      <div class="container">
+        <h1>How I Can Help</h1>
+
+        <div class="text-column intro">
+          <p>As a Licensed Marriage &amp; Family Therapist, I work with families and individuals of all ages. Choose the area that best fits your situation below — and if you're not sure where you fit, just reach out.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="photo-placeholder" role="img" aria-label="Photo placeholder for children and teens services">Photo to come</div>
+            <div>
+              <h3>Children &amp; Teens</h3>
+              <p>Help for kids and teens (4–18) with emotions, behavior, self-esteem, and change.</p>
+            </div>
+            <a class="card-link" href="/services/children-teens">Learn more</a>
+          </article>
+
+          <article class="card">
+            <div class="photo-placeholder" role="img" aria-label="Photo placeholder for play therapy">Photo to come</div>
+            <div>
+              <h3>Play Therapy</h3>
+              <p>A natural, effective way to help younger children (ages 3–12) express and heal.</p>
+            </div>
+            <a class="card-link" href="/services/play-therapy">Learn more</a>
+          </article>
+
+          <article class="card">
+            <div class="photo-placeholder" role="img" aria-label="Photo placeholder for help for frustrated parents">Photo to come</div>
+            <div>
+              <h3>Help for Frustrated Parents</h3>
+              <p>Practical support when a child's defiant or oppositional behavior has you at the end of your rope.</p>
+            </div>
+            <a class="card-link" href="/services/help-for-frustrated-parents">Learn more</a>
+          </article>
+
+          <article class="card">
+            <div class="photo-placeholder" role="img" aria-label="Photo placeholder for families and parents services">Photo to come</div>
+            <div>
+              <h3>Families &amp; Parents</h3>
+              <p>Support for families adapting to change, conflict, loss, or transition.</p>
+            </div>
+            <a class="card-link" href="/services/families">Learn more</a>
+          </article>
+
+          <article class="card">
+            <div class="photo-placeholder" role="img" aria-label="Photo placeholder for individual therapy for adults">Photo to come</div>
+            <div>
+              <h3>Individual Therapy (Adults)</h3>
+              <p>One-on-one therapy for men and women navigating life's challenges.</p>
+            </div>
+            <a class="card-link" href="/services/individual-therapy">Learn more</a>
+          </article>
+
+          <article class="card">
+            <div class="photo-placeholder" role="img" aria-label="Photo placeholder for adoption and adoptee support">Photo to come</div>
+            <div>
+              <h3>Adoption &amp; Adoptees</h3>
+              <p>Specialized support for adoptive families and adult adoptees.</p>
+            </div>
+            <a class="card-link" href="/services/adoption">Learn more</a>
+          </article>
+        </div>
+
+        <div class="text-column accordion">
+          <h3>Concerns I help with</h3>
+
+          <details class="accordion-item" open>
+            <summary>Anxiety &amp; depression</summary>
+            <div class="accordion-body">
+              <p>When worry, low mood, or exhaustion start to take over daily life, therapy offers a place to understand what's happening and find a way forward.</p>
+            </div>
+          </details>
+
+          <details class="accordion-item">
+            <summary>Grief &amp; loss</summary>
+            <div class="accordion-body">
+              <p>Support through loss of all kinds — a person, a relationship, a chapter of life — at your own pace.</p>
+            </div>
+          </details>
+
+          <details class="accordion-item">
+            <summary>Stress &amp; life transitions</summary>
+            <div class="accordion-body">
+              <p>Help adapting to change: divorce, a new job, a move, loss, or a new season of life.</p>
+            </div>
+          </details>
+
+          <details class="accordion-item">
+            <summary>Anger &amp; frustration</summary>
+            <div class="accordion-body">
+              <p>Tools to understand and manage anger and frustration, for adults and for parents of children who are struggling.</p>
+            </div>
+          </details>
+
+          <details class="accordion-item">
+            <summary>Relationships &amp; dating</summary>
+            <div class="accordion-body">
+              <p>Space to work through breakups, dating, the wish to be in a relationship, and the fear of being alone.</p>
+            </div>
+          </details>
+
+          <details class="accordion-item">
+            <summary>Parenting &amp; defiant behavior</summary>
+            <div class="accordion-body">
+              <p>Strategies for managing challenging, disrespectful, or oppositional behavior — and for feeling like a team with your child again.</p>
+            </div>
+          </details>
+
+          <details class="accordion-item">
+            <summary>Adoption &amp; identity</summary>
+            <div class="accordion-body">
+              <p>Understanding and support for adoptive families and adult adoptees, from someone who has lived it.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="closing-cta">
+          <a class="button button--primary" href="/contact">Contact me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container footer-inner">
+      <div class="footer-columns">
+        <section class="footer-column" aria-labelledby="footer-explore-heading">
+          <h2 id="footer-explore-heading">Explore</h2>
+          <ul class="footer-list">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/services">Services</a></li>
+            <li><a href="/rates">Rates &amp; Insurance</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-column" aria-labelledby="footer-resources-heading">
+          <h2 id="footer-resources-heading">Client Resources</h2>
+          <ul class="footer-list">
+            <li><a href="/forms">New Client Forms</a></li>
+            <li><a href="/make-a-payment">Make a Payment</a></li>
+            <li><a href="/resources">Helpful Links &amp; Resources</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-column" aria-labelledby="footer-contact-heading">
+          <h2 id="footer-contact-heading">Get in touch</h2>
+          <p>Johnson Counseling Services · Suzanne Johnson, MA, LMFT</p>
+          <p>8100 Penn Avenue South, Suite 151, Bloomington, MN 55431</p>
+          <p><a href="tel:6122057989">612-205-7989</a></p>
+          <p><a href="mailto:suzanne@edinatherapy.com">suzanne@edinatherapy.com</a></p>
+          <div class="footer-map-placeholder" role="img" aria-label="Embedded map placeholder for Johnson Counseling Services office location">Embedded map to come</div>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <p><a href="/privacy">Privacy &amp; Confidentiality Policy</a></p>
+        <p>In a crisis? Call or text 988 (Suicide &amp; Crisis Lifeline), 24/7, or 911.</p>
+        <p>Serving Bloomington, Edina, Eden Prairie, Richfield, Minneapolis, St. Louis Park, and the Twin Cities.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
